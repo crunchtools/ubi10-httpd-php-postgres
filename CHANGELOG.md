@@ -17,6 +17,10 @@ All notable changes to this project are documented here. The format follows
   opens an issue instead of only warning. A `v*` promote now also refuses an
   image whose `version` label names a different release of this repo.
 
+### Fixed
+
+- `.sdlc/bin/sdlc` is sdlc's current bootstrap again: cosign comes from Red Hat's hardened image on registry.access.redhat.com, never ghcr.io (a2130).
+
 ## [1.0.0] - 2026-09-20
 
 First tagged release. This image has been running in production since before
