@@ -19,7 +19,7 @@ All notable changes to this project are documented here. The format follows
 
 ### Fixed
 
-- `.sdlc/bin/sdlc` is sdlc's current bootstrap again: cosign comes from Red Hat's hardened image on registry.access.redhat.com, never ghcr.io (a2130).
+- `.sdlc/bin/sdlc` is sdlc's current bootstrap again: cosign comes from Red Hat's hardened image on registry.access.redhat.com, never ghcr.io (a2130). `SDLC_IMAGE=main` is now refused, since `:main` stopped at 0.15.8; use `latest`, a release `X.Y.Z` or `@sha256:<digest>`, or a python-sdlc clone's `bin/sdlc` with `SDLC_IMAGE=localhost/sdlc:dev` to try unreleased sdlc.
 
 ## [1.0.0] - 2026-09-20
 
